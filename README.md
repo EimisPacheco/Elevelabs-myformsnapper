@@ -1,4 +1,4 @@
-# MyFormSnapper -
+# MyFormSnapper
 
 🏆 **Category:** AI Agents Category
 
