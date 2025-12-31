@@ -1,4 +1,4 @@
-# MyNanoFormSnapper - Google Cloud AI Hackathon Submission
+# MyFormSnapper -
 
 🏆 **Category:** AI Agents Category
 
@@ -11,7 +11,7 @@ The breakthrough came from realizing that with **Google Gemini embeddings**, **G
 
 ## What it does
 
-MyNanoFormSnapper is an intelligent Chrome extension that automatically fills web forms using your personal knowledge base (resumes, portfolios, LinkedIn profiles). It combines **Google Cloud AI services** with **Chrome's built-in Gemini Nano** to deliver fast, accurate, and private form completion.
+MyFormSnapper is an intelligent Chrome extension that automatically fills web forms using your personal knowledge base (resumes, portfolios, LinkedIn profiles). It combines **Google Cloud AI services** with **Chrome's built-in Gemini Nano** to deliver fast, accurate, and private form completion.
 
 **Core Features:**
 
